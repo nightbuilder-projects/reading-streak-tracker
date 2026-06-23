@@ -14,6 +14,7 @@ body {
   border-radius: 8px;
   box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
   text-align: center;
+  min-width: 300px;
 }
 
 h1 {
@@ -45,4 +46,14 @@ button {
 
 button:hover {
   background-color: #1a7ee0;
+}
+
+.stats {
+  margin-top: 1.5rem;
+  text-align: left;
+}
+
+.stats p {
+  margin: 0.3rem 0;
+  font-size: 1rem;
 }
